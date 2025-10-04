@@ -19,9 +19,11 @@
                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Background" translatesAutoresizingMaskIntoConstraints="NO" id="DbU-5s-bJZ">
                                 <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                             </imageView>
-                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="infoDark" showsTouchWhenHighlighted="YES" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="4dT-3o-qdR">
-                                <rect key="frame" x="272.33333333333331" y="729.66666666666663" width="100.66666666666669" height="34.333333333333371"/>
-                                <buttonConfiguration key="configuration" style="gray" title="Button"/>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="infoLight" showsTouchWhenHighlighted="YES" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="4dT-3o-qdR">
+                                <rect key="frame" x="323.33333333333331" y="729" width="49.666666666666686" height="35"/>
+                                <buttonConfiguration key="configuration" style="gray">
+                                    <attributedString key="attributedTitle"/>
+                                </buttonConfiguration>
                                 <connections>
                                     <segue destination="rAv-vc-n2W" kind="presentation" modalPresentationStyle="fullScreen" modalTransitionStyle="flipHorizontal" id="IZ4-iB-dRF"/>
                                 </connections>
@@ -51,11 +53,23 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <navigationBar contentMode="scaleToFill" ambiguous="YES" translatesAutoresizingMaskIntoConstraints="NO" id="yWB-oH-f0F">
+                            <visualEffectView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="HlX-wh-91v">
+                                <rect key="frame" x="0.0" y="852" width="393" height="0.0"/>
+                                <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="BP9-2S-Chc">
+                                    <rect key="frame" x="0.0" y="0.0" width="393" height="0.0"/>
+                                    <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                </view>
+                                <blurEffect style="regular"/>
+                            </visualEffectView>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="yWB-oH-f0F">
                                 <rect key="frame" x="0.0" y="59" width="393" height="44"/>
                                 <items>
-                                    <navigationItem title="IAmRich" id="EEG-AM-pWH">
-                                        <barButtonItem key="rightBarButtonItem" title="Done" id="3Gh-zp-r97"/>
+                                    <navigationItem title="IAmRich" leftItemsSupplementBackButton="YES" id="EEG-AM-pWH">
+                                        <barButtonItem key="rightBarButtonItem" title="Done" id="3Gh-zp-r97">
+                                            <connections>
+                                                <segue destination="1ja-9s-qMD" kind="unwind" unwindAction="myUnwindActionWithUnwindSegue:" id="mNu-hH-7vJ"/>
+                                            </connections>
+                                        </barButtonItem>
                                     </navigationItem>
                                 </items>
                             </navigationBar>
@@ -75,14 +89,20 @@ healthy &amp; successful</string>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
                             <constraint firstItem="yWB-oH-f0F" firstAttribute="top" secondItem="JFR-fX-5Ua" secondAttribute="top" id="1mo-5d-cnX"/>
+                            <constraint firstItem="HlX-wh-91v" firstAttribute="top" secondItem="Dl0-gz-boS" secondAttribute="bottom" id="1yB-ZM-ngy"/>
+                            <constraint firstAttribute="bottom" secondItem="HlX-wh-91v" secondAttribute="bottom" id="FIa-G7-mZn"/>
+                            <constraint firstItem="HlX-wh-91v" firstAttribute="leading" secondItem="JFR-fX-5Ua" secondAttribute="leading" id="GjR-FW-d08"/>
+                            <constraint firstItem="yWB-oH-f0F" firstAttribute="leading" secondItem="JFR-fX-5Ua" secondAttribute="leading" id="GwX-tl-SuB"/>
                             <constraint firstItem="yWB-oH-f0F" firstAttribute="trailing" secondItem="JFR-fX-5Ua" secondAttribute="trailing" id="M8q-IW-ShW"/>
                             <constraint firstItem="eZH-kL-vR5" firstAttribute="centerX" secondItem="JFR-fX-5Ua" secondAttribute="centerX" id="bfC-91-HOh"/>
                             <constraint firstItem="eZH-kL-vR5" firstAttribute="centerY" secondItem="JFR-fX-5Ua" secondAttribute="centerY" id="meL-Ho-UY8"/>
+                            <constraint firstAttribute="trailing" secondItem="HlX-wh-91v" secondAttribute="trailing" id="q4O-kC-pg3"/>
                             <constraint firstItem="eZH-kL-vR5" firstAttribute="width" secondItem="JFR-fX-5Ua" secondAttribute="width" id="rzy-rG-lJm"/>
                         </constraints>
                     </view>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="1aJ-K9-Ksa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <exit id="1ja-9s-qMD" userLabel="Exit" sceneMemberID="exit"/>
             </objects>
             <point key="canvasLocation" x="743" y="11"/>
         </scene>
