@@ -3,7 +3,7 @@
 //  iAmRich
 //
 //  Created by Ranma on 03/10/25.
-//
+//Comunicación con el sistema 
 
 import UIKit
 
