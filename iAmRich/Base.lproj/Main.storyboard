@@ -60,25 +60,17 @@
                                     <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Background" translatesAutoresizingMaskIntoConstraints="NO" id="neR-kj-1y0">
                                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                                     </imageView>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="infoLight" showsTouchWhenHighlighted="YES" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8wD-e0-ZX6">
-                                        <rect key="frame" x="323.33333333333331" y="763" width="49.666666666666686" height="35"/>
-                                        <buttonConfiguration key="configuration" style="gray">
-                                            <attributedString key="attributedTitle"/>
-                                        </buttonConfiguration>
-                                    </button>
                                 </subviews>
                                 <viewLayoutGuide key="safeArea" id="w6l-XB-uPZ"/>
                                 <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                 <constraints>
-                                    <constraint firstItem="w6l-XB-uPZ" firstAttribute="trailing" secondItem="8wD-e0-ZX6" secondAttribute="trailing" constant="20" id="4Vc-Ko-h6Q"/>
                                     <constraint firstItem="neR-kj-1y0" firstAttribute="leading" secondItem="Tl9-qa-QQ0" secondAttribute="leading" id="Dhi-dC-l7k"/>
-                                    <constraint firstItem="w6l-XB-uPZ" firstAttribute="bottom" secondItem="8wD-e0-ZX6" secondAttribute="bottom" constant="20" id="IPq-FQ-vy0"/>
                                     <constraint firstItem="neR-kj-1y0" firstAttribute="top" secondItem="Tl9-qa-QQ0" secondAttribute="top" id="P5B-9A-YKM"/>
                                     <constraint firstItem="w6l-XB-uPZ" firstAttribute="trailing" secondItem="neR-kj-1y0" secondAttribute="trailing" id="Usx-Gc-u0J"/>
                                     <constraint firstAttribute="bottom" secondItem="neR-kj-1y0" secondAttribute="bottom" id="msu-Ce-QEk"/>
                                 </constraints>
                             </view>
-                            <visualEffectView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="HlX-wh-91v">
+                            <visualEffectView opaque="NO" alpha="0.90000000000000002" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="HlX-wh-91v">
                                 <rect key="frame" x="0.0" y="852" width="393" height="0.0"/>
                                 <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="BP9-2S-Chc">
                                     <rect key="frame" x="0.0" y="0.0" width="393" height="0.0"/>
